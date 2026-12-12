@@ -1,1 +1,1 @@
-this repo isn't for sync, just copy local_manifest/kernel-6.12.xml over .repo/local_manifest
+this repo isn't for sync, just copy local_manifess/kernel-6.12.xml over .repo/local_manifests
